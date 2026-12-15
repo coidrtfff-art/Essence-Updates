@@ -1,0 +1,2 @@
+v2.6.2
+https://github.com/doitsujin/dxvk/releases/download/v2.6.2/dxvk-2.6.2.tar.gz

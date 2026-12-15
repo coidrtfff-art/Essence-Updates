@@ -1,0 +1,31 @@
+Essence: Fortnite 1.7.2 (Preseason) with bots
+
+1. Put your Fortnite 1.7.2 build folder in this folder and name it 1.7.2
+   (so you have Essence\1.7.2\FortniteGame\...). The launcher finds it on its own.
+   Or keep it anywhere and choose it in the launcher with the folder button.
+2. Double-click "Play Essence.cmd".
+   If Windows SmartScreen says it protected your PC, click More info -> Run anyway.
+3. Press Play. The first start takes a minute or two.
+
+On a new PC, double-click "Install Requirements.cmd" first (click Yes when Windows asks).
+It installs these two Microsoft parts the game needs; you can also get them by hand:
+  - Microsoft Visual C++ Redistributable (x64): https://aka.ms/vs/17/release/vc_redist.x64.exe
+  - DirectX End-User Runtime (June 2010): https://www.microsoft.com/en-us/download/details.aspx?id=35
+
+Allow the launcher through Windows Firewall if asked.
+
+UPDATES
+When there's a new version, the launcher shows "Update now" at the top. Close the game, click it,
+and the launcher downloads only what changed and restarts. Your settings, keybinds and locker stay as they are.
+
+PLAY WITH FRIENDS (party up and land in the same match)
+1. Everyone installs Radmin VPN (free, radmin-vpn.com). One person creates a network,
+   the others join it (Network -> Join network). Everyone must show online there.
+2. Everyone sets a different display name in the launcher (Player panel).
+3. The host: Play with friends -> "Host for friends", press Play.
+   Click Yes when Windows asks about the firewall. The launcher shows the host's address
+   (like 26.12.34.56): send it to your friends. The host keeps their game open the whole time.
+4. Friends: Play with friends -> "Join a friend", type the host's address, press Test, then Play.
+5. In the game: Friends -> Add Friend, type the other player's display name; they accept.
+   Invite friends to your party (or join theirs). The party leader picks Solo, Duos or Squads
+   in the game and presses Play. Party members land on the same team.
