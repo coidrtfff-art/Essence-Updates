@@ -8,6 +8,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const accounts = require("./accounts.js");
 
 const QUEUE_DIR = path.join(__dirname, "..", "Launcher", "GameServer", "Runtime", "progression-queue");
 const STORE_FILE = path.join(__dirname, "..", "profiles", "stats-store.json");
@@ -109,14 +110,16 @@ function ingest() {
     return s;
 }
 
-// Which recorded player is this account? The account id is the display name. If it matches no one
-// but only one player has ever been recorded (one PC, name changed later), those stats are yours.
+// Which recorded player is this account? The account id is the display name. If it matches no one but only
+// one player has ever been recorded, those stats are yours only if this is your own PC (you changed your name);
+// a friend on your server, or someone using a copy you sent, never gets them.
 function matchesFor(accountId) {
     const s = ingest();
     const all = Object.values(s.matches);
     const id = String(accountId || "").toLowerCase();
     let mine = all.filter(m => m.username.toLowerCase() === id);
-    if (!mine.length) {
+    const isHost = accounts.normId(id) === accounts.normId(accounts.idForName(accounts.configName()));
+    if (!mine.length && isHost) {
         const names = [...new Set(all.map(m => m.username.toLowerCase()))];
         if (names.length === 1) mine = all;
     }
